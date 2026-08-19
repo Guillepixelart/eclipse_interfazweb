@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HeliosMind - Dashboard Solar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header>
+            <h1>HeliosMind</h1>
+            <p>Seguidor Solar Inteligente IoT</p>
+            <div id="status-badge" class="badge disconnected">Desconectado</div>
+        </header>
+
+        <main class="grid-layout">
+            <section class="card mascot-card">
+                <div class="mascot-container">
+                    <svg viewBox="0 0 100 100" class="mascot-svg">
+                        <path d="M50,60 Q50,85 50,95" stroke="#22c55e" stroke-width="4" fill="none" stroke-linecap="round"/>
+                        <path d="M50,75 Q35,70 40,65 Q50,70 50,75" fill="#22c55e"/>
+                        <path d="M50,80 Q65,75 60,70 Q50,75 50,80" fill="#22c55e"/>
+                        <g fill="#eab308">
+                            <ellipse cx="50" cy="25" rx="7" ry="14" transform="rotate(0 50 50)"/>
+                            <ellipse cx="50" cy="25" rx="7" ry="14" transform="rotate(30 50 50)"/>
+                            <ellipse cx="50" cy="25" rx="7" ry="14" transform="rotate(60 50 50)"/>
+                            <ellipse cx="50" cy="25" rx="7" ry="14" transform="rotate(90 50 50)"/>
+                            <ellipse cx="50" cy="25" rx="7" ry="14" transform="rotate(120 50 50)"/>
+                            <ellipse cx="50" cy="25" rx="7" ry="14" transform="rotate(150 50 50)"/>
+                            <ellipse cx="50" cy="25" rx="7" ry="14" transform="rotate(180 50 50)"/>
+                            <ellipse cx="50" cy="25" rx="7" ry="14" transform="rotate(210 50 50)"/>
+                            <ellipse cx="50" cy="25" rx="7" ry="14" transform="rotate(240 50 50)"/>
+                            <ellipse cx="50" cy="25" rx="7" ry="14" transform="rotate(270 50 50)"/>
+                            <ellipse cx="50" cy="25" rx="7" ry="14" transform="rotate(300 50 50)"/>
+                            <ellipse cx="50" cy="25" rx="7" ry="14" transform="rotate(330 50 50)"/>
+                        </g>
+                        <circle cx="50" cy="50" r="22" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+                        <line x1="35" y1="50" x2="65" y2="50" stroke="#334155" stroke-width="1"/>
+                        <line x1="50" y1="35" x2="50" y2="65" stroke="#334155" stroke-width="1"/>
+                        <circle cx="42" cy="48" r="3.5" fill="#38bdf8"/>
+                        <circle cx="58" cy="48" r="3.5" fill="#38bdf8"/>
+                        <circle cx="43" cy="46.5" r="1" fill="#ffffff"/>
+                        <circle cx="59" cy="46.5" r="1" fill="#ffffff"/>
+                        <path d="M44,56 Q50,61 56,56" stroke="#38bdf8" stroke-width="2" fill="none" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div class="speech-bubble">
+                    <p id="mascot-text">Estableciendo comunicación con el sistema...</p>
+                </div>
+            </section>
+
+            <section class="metrics-grid">
+                <div class="card metric-card">
+                    <h3>Voltaje Generado</h3>
+                    <div class="value"><span id="val-voltaje">0.00</span> V</div>
+                </div>
+                <div class="card metric-card">
+                    <h3>Ángulo del Motor</h3>
+                    <div class="value"><span id="val-angulo">0</span>°</div>
+                </div>
+                <div class="card metric-card">
+                    <h3>Carga de Batería</h3>
+                    <div class="value"><span id="val-bateria">0</span>%</div>
+                    <div class="progress-bar-container">
+                        <div id="bar-bateria" class="progress-bar"></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
